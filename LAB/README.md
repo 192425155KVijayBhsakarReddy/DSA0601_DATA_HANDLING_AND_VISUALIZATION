@@ -7,6 +7,7 @@ This folder contains all laboratory experiments, sample datasets, Python scripts
 | Set | Topic | Dataset | Files |
 |---|---|---|---|
 | [Set1](./Set1) | EV Charging Station Utilization | `EV_Charging_Sessions.csv` | `1.py`, `2.py`, `3.py`, `Q1.docx`–`Q4.docx` |
+| [Set2](./Set2) | Urban Air Quality Monitoring | `Air_Quality_Index.csv` | `1.py`, `2.py`, `3.py`, `Q1.docx`–`Q4.docx` |
 
 ## How to Run
 
